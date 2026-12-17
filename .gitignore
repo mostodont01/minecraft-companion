@@ -1,0 +1,6 @@
+node_modules/
+.env
+config.local.json
+*.log
+# local test server and worlds
+server/
