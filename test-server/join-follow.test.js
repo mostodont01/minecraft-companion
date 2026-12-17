@@ -30,7 +30,7 @@ before(async () => {
   player = mineflayer.createBot({ host: '127.0.0.1', port, username: 'Tester', auth: 'offline', version: false })
   player.on('chat', (from, text) => { if (from === 'Rook') heard.push(text) })
   await once(player, 'spawn')
-  rook = new Companion({ ...DEFAULTS, port })
+  rook = new Companion({ ...DEFAULTS, port }, async () => ({ say: '', action: 'none' }))
   rook.start()
   await once(rook, 'ready')
 }, { timeout: 180_000 })

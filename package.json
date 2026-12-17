@@ -10,14 +10,17 @@
   "scripts": {
     "start": "node --disable-warning=DEP0040 bin/rook.js",
     "server": "node bin/server.js",
-    "test": "node --test test/*.test.js",
-    "test:server": "node --test test-server/*.test.js"
+    "desktop": "node --disable-warning=DEP0040 bin/desktop.js",
+    "test": "node --disable-warning=DEP0040 --test test/*.test.js",
+    "test:server": "node --disable-warning=DEP0040 --test --test-concurrency=1 test-server/*.test.js",
+    "try:claude": "node test-server/claude.mjs"
   },
   "dependencies": {
     "mineflayer": "^4.39.1",
     "mineflayer-pathfinder": "^2.4.5"
   },
   "devDependencies": {
-    "minecraft-data": "^3.120.0"
+    "minecraft-data": "^3.120.0",
+    "vec3": "^0.2.0"
   }
 }

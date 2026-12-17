@@ -7,7 +7,11 @@ export const DEFAULTS = {
   // The bot refuses to connect anywhere that isn't listed here. Own worlds only.
   allowedHosts: ['127.0.0.1', 'localhost'],
   // Player names the bot listens to. Empty = everyone on the server.
-  owners: []
+  owners: [],
+  // Runs on the Claude Code login (claude -p)
+  model: 'claude-haiku-5-5',
+  // SSH name of the Windows computer that runs the server (npm run desktop)
+  desktop: 'desktop'
 }
 
 /** Defaults overridden by config.local.json (not in git), then by command line values. */
