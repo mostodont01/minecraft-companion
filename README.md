@@ -16,4 +16,7 @@ to do, and the bot does it.
 ## Base
 
 [Mineflayer](https://github.com/PrismarineJS/mineflayer) (Node.js 22+) with
-[mineflayer-pathfinder](https://github.com/PrismarineJS/mineflayer-pathfinder), Minecraft Java **1.21.10**.
+[mineflayer-pathfinder](https://github.com/PrismarineJS/mineflayer-pathfinder).
+
+**Minecraft versions:** the goal is every Java version Mineflayer supports, currently 1.8.8 to 26.1, detected
+automatically when the bot joins. Development starts on 1.21.10.
